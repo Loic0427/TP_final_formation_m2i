@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Blog.API/Blog.API.csproj" Id="c80f3fc3-1d33-447e-a73d-0e20d5b62ca5" />
+  <Project Path="Blog.Console/Blog.Console.csproj" />
+  <Project Path="ProjetFinal/ProjetFinal.csproj" />
+</Solution>

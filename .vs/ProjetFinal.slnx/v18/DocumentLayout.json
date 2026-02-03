@@ -1,0 +1,257 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Administrateur\\Desktop\\ProjetFinal\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrateur\\Desktop\\ProjetFinal\\Blog.API\\Migrations\\20260202154823_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Blog.API\\Migrations\\20260202154823_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrateur\\Desktop\\ProjetFinal\\Blog.API\\Migrations\\20260202154429_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Blog.API\\Migrations\\20260202154429_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C80F3FC3-1D33-447E-A73D-0E20D5B62CA5}|Blog.API\\Blog.API.csproj|c:\\users\\administrateur\\desktop\\projetfinal\\blog.api\\controllers\\articlescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C80F3FC3-1D33-447E-A73D-0E20D5B62CA5}|Blog.API\\Blog.API.csproj|solutionrelative:blog.api\\controllers\\articlescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrateur\\Desktop\\ProjetFinal\\Blog.API\\Migrations\\20260202154020_Initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Blog.API\\Migrations\\20260202154020_Initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C80F3FC3-1D33-447E-A73D-0E20D5B62CA5}|Blog.API\\Blog.API.csproj|c:\\users\\administrateur\\desktop\\projetfinal\\blog.api\\models\\comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C80F3FC3-1D33-447E-A73D-0E20D5B62CA5}|Blog.API\\Blog.API.csproj|solutionrelative:blog.api\\models\\comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C80F3FC3-1D33-447E-A73D-0E20D5B62CA5}|Blog.API\\Blog.API.csproj|c:\\users\\administrateur\\desktop\\projetfinal\\blog.api\\models\\article.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C80F3FC3-1D33-447E-A73D-0E20D5B62CA5}|Blog.API\\Blog.API.csproj|solutionrelative:blog.api\\models\\article.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C80F3FC3-1D33-447E-A73D-0E20D5B62CA5}|Blog.API\\Blog.API.csproj|c:\\users\\administrateur\\desktop\\projetfinal\\blog.api\\data\\blogcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C80F3FC3-1D33-447E-A73D-0E20D5B62CA5}|Blog.API\\Blog.API.csproj|solutionrelative:blog.api\\data\\blogcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C80F3FC3-1D33-447E-A73D-0E20D5B62CA5}|Blog.API\\Blog.API.csproj|c:\\users\\administrateur\\desktop\\projetfinal\\blog.api\\services\\articleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C80F3FC3-1D33-447E-A73D-0E20D5B62CA5}|Blog.API\\Blog.API.csproj|solutionrelative:blog.api\\services\\articleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C80F3FC3-1D33-447E-A73D-0E20D5B62CA5}|Blog.API\\Blog.API.csproj|c:\\users\\administrateur\\desktop\\projetfinal\\blog.api\\services\\commentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C80F3FC3-1D33-447E-A73D-0E20D5B62CA5}|Blog.API\\Blog.API.csproj|solutionrelative:blog.api\\services\\commentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C80F3FC3-1D33-447E-A73D-0E20D5B62CA5}|Blog.API\\Blog.API.csproj|c:\\users\\administrateur\\desktop\\projetfinal\\blog.api\\controllers\\commentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C80F3FC3-1D33-447E-A73D-0E20D5B62CA5}|Blog.API\\Blog.API.csproj|solutionrelative:blog.api\\controllers\\commentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C80F3FC3-1D33-447E-A73D-0E20D5B62CA5}|Blog.API\\Blog.API.csproj|c:\\users\\administrateur\\desktop\\projetfinal\\blog.api\\dtos\\updatearticledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C80F3FC3-1D33-447E-A73D-0E20D5B62CA5}|Blog.API\\Blog.API.csproj|solutionrelative:blog.api\\dtos\\updatearticledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C80F3FC3-1D33-447E-A73D-0E20D5B62CA5}|Blog.API\\Blog.API.csproj|c:\\users\\administrateur\\desktop\\projetfinal\\blog.api\\dtos\\createcommentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C80F3FC3-1D33-447E-A73D-0E20D5B62CA5}|Blog.API\\Blog.API.csproj|solutionrelative:blog.api\\dtos\\createcommentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C80F3FC3-1D33-447E-A73D-0E20D5B62CA5}|Blog.API\\Blog.API.csproj|c:\\users\\administrateur\\desktop\\projetfinal\\blog.api\\dtos\\createarticledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C80F3FC3-1D33-447E-A73D-0E20D5B62CA5}|Blog.API\\Blog.API.csproj|solutionrelative:blog.api\\dtos\\createarticledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C80F3FC3-1D33-447E-A73D-0E20D5B62CA5}|Blog.API\\Blog.API.csproj|c:\\users\\administrateur\\desktop\\projetfinal\\blog.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C80F3FC3-1D33-447E-A73D-0E20D5B62CA5}|Blog.API\\Blog.API.csproj|solutionrelative:blog.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 501,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Comment.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\ProjetFinal\\Blog.API\\Models\\Comment.cs",
+              "RelativeDocumentMoniker": "Blog.API\\Models\\Comment.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\ProjetFinal\\Blog.API\\Models\\Comment.cs",
+              "RelativeToolTip": "Blog.API\\Models\\Comment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T12:43:00.167Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Article.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\ProjetFinal\\Blog.API\\Models\\Article.cs",
+              "RelativeDocumentMoniker": "Blog.API\\Models\\Article.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\ProjetFinal\\Blog.API\\Models\\Article.cs",
+              "RelativeToolTip": "Blog.API\\Models\\Article.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T11:18:25.924Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ArticlesController.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\ProjetFinal\\Blog.API\\Controllers\\ArticlesController.cs",
+              "RelativeDocumentMoniker": "Blog.API\\Controllers\\ArticlesController.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\ProjetFinal\\Blog.API\\Controllers\\ArticlesController.cs",
+              "RelativeToolTip": "Blog.API\\Controllers\\ArticlesController.cs",
+              "ViewState": "AgIAAIkAAAAAAAAAAAA8wKIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T13:30:36.979Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BlogContext.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\ProjetFinal\\Blog.API\\Data\\BlogContext.cs",
+              "RelativeDocumentMoniker": "Blog.API\\Data\\BlogContext.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\ProjetFinal\\Blog.API\\Data\\BlogContext.cs",
+              "RelativeToolTip": "Blog.API\\Data\\BlogContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACwAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T13:01:57.264Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CommentsController.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\ProjetFinal\\Blog.API\\Controllers\\CommentsController.cs",
+              "RelativeDocumentMoniker": "Blog.API\\Controllers\\CommentsController.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\ProjetFinal\\Blog.API\\Controllers\\CommentsController.cs",
+              "RelativeToolTip": "Blog.API\\Controllers\\CommentsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T13:31:18.023Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CommentService.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\ProjetFinal\\Blog.API\\Services\\CommentService.cs",
+              "RelativeDocumentMoniker": "Blog.API\\Services\\CommentService.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\ProjetFinal\\Blog.API\\Services\\CommentService.cs",
+              "RelativeToolTip": "Blog.API\\Services\\CommentService.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAowBUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T13:28:57.46Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CreateArticleDto.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\ProjetFinal\\Blog.API\\DTOs\\CreateArticleDto.cs",
+              "RelativeDocumentMoniker": "Blog.API\\DTOs\\CreateArticleDto.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\ProjetFinal\\Blog.API\\DTOs\\CreateArticleDto.cs",
+              "RelativeToolTip": "Blog.API\\DTOs\\CreateArticleDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T13:24:13.372Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CreateCommentDto.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\ProjetFinal\\Blog.API\\DTOs\\CreateCommentDto.cs",
+              "RelativeDocumentMoniker": "Blog.API\\DTOs\\CreateCommentDto.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\ProjetFinal\\Blog.API\\DTOs\\CreateCommentDto.cs",
+              "RelativeToolTip": "Blog.API\\DTOs\\CreateCommentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T13:25:01.668Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\ProjetFinal\\Blog.API\\Program.cs",
+              "RelativeDocumentMoniker": "Blog.API\\Program.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\ProjetFinal\\Blog.API\\Program.cs",
+              "RelativeToolTip": "Blog.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T13:02:31.473Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UpdateArticleDto.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\ProjetFinal\\Blog.API\\DTOs\\UpdateArticleDto.cs",
+              "RelativeDocumentMoniker": "Blog.API\\DTOs\\UpdateArticleDto.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\ProjetFinal\\Blog.API\\DTOs\\UpdateArticleDto.cs",
+              "RelativeToolTip": "Blog.API\\DTOs\\UpdateArticleDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T13:24:55.665Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ArticleService.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\ProjetFinal\\Blog.API\\Services\\ArticleService.cs",
+              "RelativeDocumentMoniker": "Blog.API\\Services\\ArticleService.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\ProjetFinal\\Blog.API\\Services\\ArticleService.cs",
+              "RelativeToolTip": "Blog.API\\Services\\ArticleService.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAIwBwAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T13:26:22.545Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20260202154823_initial.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\ProjetFinal\\Blog.API\\Migrations\\20260202154823_initial.cs",
+              "RelativeDocumentMoniker": "Blog.API\\Migrations\\20260202154823_initial.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\ProjetFinal\\Blog.API\\Migrations\\20260202154823_initial.cs",
+              "RelativeToolTip": "Blog.API\\Migrations\\20260202154823_initial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T15:48:24.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "20260202154429_initial.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\ProjetFinal\\Blog.API\\Migrations\\20260202154429_initial.cs",
+              "RelativeDocumentMoniker": "Blog.API\\Migrations\\20260202154429_initial.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\ProjetFinal\\Blog.API\\Migrations\\20260202154429_initial.cs",
+              "RelativeToolTip": "Blog.API\\Migrations\\20260202154429_initial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T15:44:29.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20260202154020_Initial.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\ProjetFinal\\Blog.API\\Migrations\\20260202154020_Initial.cs",
+              "RelativeDocumentMoniker": "Blog.API\\Migrations\\20260202154020_Initial.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\ProjetFinal\\Blog.API\\Migrations\\20260202154020_Initial.cs",
+              "RelativeToolTip": "Blog.API\\Migrations\\20260202154020_Initial.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T15:40:20.583Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
